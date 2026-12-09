@@ -190,7 +190,8 @@
             "Yes",
             "Idle_No_Loop",
             "Surprise",
-            "Idle_FoldArms_Loop"
+            "Idle_FoldArms_Loop",
+            "Walk_Bwd_Loop"
           ]
         }
       ]
