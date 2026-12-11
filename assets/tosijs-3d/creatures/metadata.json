@@ -1,0 +1,6 @@
+{
+  "credit": "tosijs-3d: creature test meshes, modelled in Blender from code (bin/creatures)",
+  "license": "Ours (made for tosijs-3d); CC0 1.0 proposed, not yet decided, so nothing here is published",
+  "link": "https://3d.tosijs.net",
+  "note": "Test meshes for tosijs-3d's non-biped rigs (board #5092). Real size in metres, standing on the ground, Blender's frame (nose -Y, up +Z; in the GLB nose +Z, up +Y), a rest pose that is easy to fit (legs straight under the body, tail straight back, mouth closed), all-quad cages subdivided once, eyes a separate mesh. bin/creatures/<name>.py rebuilds each one and draws <name>.png, a contact sheet of four views. No publish glob yet: add one once the licence is settled."
+}
