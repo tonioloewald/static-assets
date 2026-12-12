@@ -460,3 +460,16 @@ base level, smooth-shaded, each at the origin with its eyes:
 A-pose, facing +Z, metres, no materials. Inputs for the universal character
 builder (auto-rig any mesh). Male and female share one topology, vertex for
 vertex.
+
+## Tonio's bestiary (`tonio/creatures/<slug>/`)
+
+Tonio's creatures, CC BY 4.0: a four-view reference sheet per creature (from his Gemini
+chat), the Meshy mesh it was made from remeshed to 10k and 3k triangles, and for the
+rigged ones `rigged/<slug>-rigged-10k.glb` and `-3k.glb` (rigged and animated in Blender
+by the blender-rigging skill: 41 joints on the four-legged plan, clips with their speed
+and a `once` flag in each glTF animation's extras). `bestiary.json` (`bun
+bin/bestiary.ts`) is the catalogue tosijs-3d's bestiary reads: the hand-kept half (name,
+sheet number, body plan, tags) is the `creatures` table in the folder's metadata.json,
+the rest is read off the files. The full-detail meshes are kept, not served (over
+Cloudflare Pages' 25 MiB file limit). `bin/meshy/` is the Meshy pipeline that made them
+(image to textured mesh, remeshed to 10k and 3k; the API key comes from the environment).

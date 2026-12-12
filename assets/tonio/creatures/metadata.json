@@ -1,0 +1,478 @@
+{
+  "note": "Tonio's creatures, the bestiary: one folder per creature, named by its slug. Each holds the reference sheet the mesh was made from (a four-view turnaround, from Tonio's 'Manga Creature References' Gemini chat; the PNG as made, and a JPEG of it to serve), the Meshy meshes remeshed to 10,000 and 3,000 triangles (and *-full.glb, as generated), and, for the rigged ones, rigged/: the skinned meshes with their clips (rigged and animated in Blender with the blender-rigging skill; each glTF animation's extras give its speed in m/s and once: 1 for a clip played once). Everything here is CC BY 4.0, from the tonio namespace. Published: the 10k and 3k meshes, the 10k thumbnail, the reference JPEGs, the rigged 10k and 3k, and bestiary.json (bun bin/bestiary.ts), the catalogue tosijs-3d's bestiary reads. Not published: the full-detail meshes (30 to 80 MB, over Cloudflare Pages' 25 MiB file limit), the reference PNGs, .blend files, the Meshy task logs (_meshy/), earlier rig versions and review videos (archive/), the sheets given to Gemini (_sources/), and _work/. 'creatures' below is the catalogue's hand-kept half: name, the reference sheet's number, the body plan it rigs on, tags.",
+  "publish": [
+    "*/*-10k.glb",
+    "*/*-3k.glb",
+    "*/*-10k-thumb.png",
+    "*/*-reference*.jpg",
+    "*/rigged/*-rigged-10k.glb",
+    "*/rigged/*-rigged-3k.glb",
+    "bestiary.json"
+  ],
+  "exclude": [
+    "**/archive/**",
+    "**/_meshy/**",
+    "**/_sources/**",
+    "_work/**"
+  ],
+  "creatures": {
+    "german-shepherd": {
+      "name": "German Shepherd",
+      "sheet": 1,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "dog",
+        "pet"
+      ]
+    },
+    "rattlesnake": {
+      "name": "Rattlesnake",
+      "sheet": 2,
+      "plan": "serpent",
+      "tags": [
+        "reptile",
+        "snake",
+        "venomous"
+      ]
+    },
+    "raven": {
+      "name": "Raven",
+      "sheet": 3,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "corvid",
+        "flying"
+      ]
+    },
+    "red-tailed-hawk": {
+      "name": "Red-tailed Hawk",
+      "sheet": 4,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "raptor",
+        "flying"
+      ]
+    },
+    "bottlenose-dolphin": {
+      "name": "Bottlenose Dolphin",
+      "sheet": 5,
+      "plan": "fish (up and down)",
+      "tags": [
+        "mammal",
+        "cetacean",
+        "swimming"
+      ]
+    },
+    "humpback-whale": {
+      "name": "Humpback Whale",
+      "sheet": 6,
+      "plan": "fish (up and down)",
+      "tags": [
+        "mammal",
+        "cetacean",
+        "swimming"
+      ]
+    },
+    "great-white-shark": {
+      "name": "Great White Shark",
+      "sheet": 7,
+      "plan": "fish (side to side)",
+      "tags": [
+        "fish",
+        "shark",
+        "swimming"
+      ]
+    },
+    "bluefin-tuna": {
+      "name": "Bluefin Tuna",
+      "sheet": 8,
+      "plan": "fish (side to side)",
+      "tags": [
+        "fish",
+        "swimming"
+      ]
+    },
+    "octopus": {
+      "name": "Octopus",
+      "sheet": 9,
+      "plan": "octopus",
+      "tags": [
+        "cephalopod",
+        "swimming"
+      ]
+    },
+    "tarantula": {
+      "name": "Tarantula",
+      "sheet": 10,
+      "plan": "legs round a body",
+      "tags": [
+        "arachnid",
+        "spider"
+      ]
+    },
+    "brown-rat": {
+      "name": "Brown Rat",
+      "sheet": 11,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "rodent"
+      ]
+    },
+    "brown-bear": {
+      "name": "Brown Bear",
+      "sheet": 12,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "bear"
+      ]
+    },
+    "stag-beetle": {
+      "name": "Stag Beetle",
+      "sheet": 13,
+      "plan": "legs round a body",
+      "tags": [
+        "insect",
+        "beetle"
+      ]
+    },
+    "komodo-dragon": {
+      "name": "Komodo Dragon",
+      "sheet": 14,
+      "plan": "four-legged (sprawling)",
+      "tags": [
+        "reptile",
+        "lizard"
+      ]
+    },
+    "pegasus": {
+      "name": "Pegasus",
+      "sheet": 15,
+      "plan": "four-legged with wings",
+      "tags": [
+        "fantasy",
+        "horse",
+        "flying"
+      ]
+    },
+    "british-shorthair-cat": {
+      "name": "British Shorthair Cat",
+      "sheet": 16,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "cat",
+        "pet"
+      ]
+    },
+    "siberian-tiger": {
+      "name": "Siberian Tiger",
+      "sheet": 17,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "cat",
+        "big cat"
+      ]
+    },
+    "giant-zombie-rat": {
+      "name": "Giant Zombie Rat",
+      "sheet": 18,
+      "plan": "four-legged",
+      "tags": [
+        "fantasy",
+        "undead",
+        "rodent"
+      ]
+    },
+    "velociraptor": {
+      "name": "Velociraptor",
+      "sheet": 19,
+      "plan": "two legs and a tail",
+      "tags": [
+        "dinosaur"
+      ]
+    },
+    "brachiosaurus": {
+      "name": "Brachiosaurus",
+      "sheet": 20,
+      "plan": "four-legged",
+      "tags": [
+        "dinosaur",
+        "sauropod"
+      ]
+    },
+    "t-rex": {
+      "name": "Tyrannosaurus Rex",
+      "sheet": 21,
+      "plan": "two legs and a tail",
+      "tags": [
+        "dinosaur"
+      ]
+    },
+    "brown-bat": {
+      "name": "Brown Bat",
+      "sheet": 22,
+      "plan": "bat",
+      "tags": [
+        "mammal",
+        "flying"
+      ]
+    },
+    "giraffe": {
+      "name": "Giraffe",
+      "sheet": 25,
+      "plan": "four-legged",
+      "tags": [
+        "mammal"
+      ]
+    },
+    "herring-gull": {
+      "name": "Herring Gull",
+      "sheet": 26,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "seabird",
+        "flying"
+      ]
+    },
+    "red-deer-stag": {
+      "name": "Red Deer Stag",
+      "sheet": 27,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "deer",
+        "antlers"
+      ]
+    },
+    "red-crowned-crane": {
+      "name": "Red-crowned Crane",
+      "sheet": 28,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "wader",
+        "flying"
+      ]
+    },
+    "pteranodon": {
+      "name": "Pteranodon",
+      "sheet": 29,
+      "plan": "bat",
+      "tags": [
+        "reptile",
+        "pterosaur",
+        "flying"
+      ]
+    },
+    "emperor-scorpion": {
+      "name": "Emperor Scorpion",
+      "sheet": 30,
+      "plan": "legs round a body",
+      "tags": [
+        "arachnid",
+        "scorpion",
+        "venomous"
+      ]
+    },
+    "mounted-knight": {
+      "name": "Mounted Knight",
+      "sheet": 31,
+      "plan": "rider",
+      "tags": [
+        "person",
+        "horse",
+        "medieval"
+      ]
+    },
+    "mounted-cowboy": {
+      "name": "Mounted Cowboy",
+      "sheet": 32,
+      "plan": "rider",
+      "tags": [
+        "person",
+        "horse",
+        "western"
+      ]
+    },
+    "saddled-horse": {
+      "name": "Saddled Horse",
+      "sheet": 33,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "horse",
+        "mount"
+      ]
+    },
+    "tree-frog": {
+      "name": "Tree Frog",
+      "sheet": 34,
+      "plan": "four-legged (hopping)",
+      "tags": [
+        "amphibian",
+        "frog"
+      ]
+    },
+    "red-rock-crab": {
+      "name": "Red Rock Crab",
+      "sheet": 35,
+      "plan": "legs round a body",
+      "tags": [
+        "crustacean",
+        "crab"
+      ]
+    },
+    "naga": {
+      "name": "Naga",
+      "sheet": 36,
+      "plan": "serpent with a person",
+      "tags": [
+        "fantasy",
+        "snake",
+        "person"
+      ]
+    },
+    "dragon-four-legged": {
+      "name": "Dragon",
+      "sheet": 37,
+      "plan": "four-legged with wings",
+      "tags": [
+        "fantasy",
+        "dragon",
+        "flying"
+      ]
+    },
+    "wyvern": {
+      "name": "Wyvern",
+      "sheet": 38,
+      "plan": "two legs and wings",
+      "tags": [
+        "fantasy",
+        "dragon",
+        "flying"
+      ]
+    },
+    "sea-nettle-jellyfish": {
+      "name": "Sea Nettle Jellyfish",
+      "sheet": 39,
+      "plan": "floater",
+      "tags": [
+        "cnidarian",
+        "swimming"
+      ]
+    },
+    "winged-demon": {
+      "name": "Winged Demon",
+      "sheet": 40,
+      "plan": "two legs and wings",
+      "tags": [
+        "fantasy",
+        "demon",
+        "flying"
+      ]
+    },
+    "indian-elephant": {
+      "name": "Indian Elephant",
+      "sheet": 41,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "elephant"
+      ]
+    },
+    "rhinoceros": {
+      "name": "Indian Rhinoceros",
+      "sheet": 42,
+      "plan": "four-legged",
+      "tags": [
+        "mammal"
+      ]
+    },
+    "saltwater-crocodile": {
+      "name": "Saltwater Crocodile",
+      "sheet": 43,
+      "plan": "four-legged (sprawling)",
+      "tags": [
+        "reptile",
+        "crocodilian",
+        "swimming"
+      ]
+    },
+    "gorilla": {
+      "name": "Silverback Gorilla",
+      "sheet": 44,
+      "plan": "ape",
+      "tags": [
+        "mammal",
+        "primate",
+        "ape"
+      ]
+    },
+    "spider-monkey": {
+      "name": "Spider Monkey",
+      "sheet": 45,
+      "plan": "ape",
+      "tags": [
+        "mammal",
+        "primate",
+        "monkey"
+      ]
+    },
+    "flamingo": {
+      "name": "American Flamingo",
+      "sheet": 46,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "wader",
+        "flying"
+      ]
+    },
+    "canada-goose": {
+      "name": "Canada Goose",
+      "sheet": 47,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "waterfowl",
+        "flying"
+      ]
+    },
+    "tree-sloth": {
+      "name": "Three-toed Sloth",
+      "sheet": 48,
+      "plan": "ape",
+      "tags": [
+        "mammal"
+      ]
+    },
+    "snowy-owl": {
+      "name": "Snowy Owl",
+      "sheet": 49,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "owl",
+        "flying"
+      ]
+    },
+    "tosi-owl": {
+      "name": "Tosi Owl",
+      "sheet": 50,
+      "plan": "bird",
+      "tags": [
+        "mascot",
+        "bird",
+        "owl",
+        "stylized"
+      ]
+    }
+  }
+}
