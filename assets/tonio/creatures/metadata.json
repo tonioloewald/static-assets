@@ -1,21 +1,23 @@
 {
-  "note": "Tonio's creatures, the bestiary: one folder per creature, named by its slug. Each holds the reference sheet the mesh was made from (a four-view turnaround, from Tonio's 'Manga Creature References' Gemini chat; the PNG as made, and a JPEG of it to serve), the Meshy meshes remeshed to 10,000 and 3,000 triangles (and *-full.glb, as generated), and, for the rigged ones, rigged/: the skinned meshes with their clips (rigged and animated in Blender with the blender-rigging skill; each glTF animation's extras give its speed in m/s and once: 1 for a clip played once). Everything here is CC BY 4.0, from the tonio namespace. Published: the 10k and 3k meshes, the 10k thumbnail, the reference JPEGs, the rigged 10k and 3k, and bestiary.json (bun bin/bestiary.ts), the catalogue tosijs-3d's bestiary reads. Not published: the full-detail meshes (30 to 80 MB, over Cloudflare Pages' 25 MiB file limit), the reference PNGs, .blend files, the Meshy task logs (_meshy/), earlier rig versions and review videos (archive/), the sheets given to Gemini (_sources/), and _work/. 'creatures' below is the catalogue's hand-kept half: name, the reference sheet's number, the body plan it rigs on, tags.",
+  "note": "Tonio's creatures, the bestiary: one folder per creature, named by its slug. Each holds the reference sheet the mesh was made from (a four-view turnaround, from Tonio's 'Manga Creature References' Gemini chat; the PNG as made, and a JPEG of it to serve), the Meshy meshes remeshed to 10,000 and 3,000 triangles (and *-full.glb, as generated), and, for the rigged ones, rigged/: the skinned meshes with their clips (rigged and animated in Blender with the blender-rigging skill; each glTF animation's extras give its speed in m/s and once: 1 for a clip played once). CC BY 4.0 from the tonio namespace, except folders whose own metadata.json says otherwise (Prince of Destruction 3D's carry an x-made-for header; the snow pup, first released in tonio/ai, stays CC0). Humanoid subjects live in tonio/bipeds. Published: the 10k and 3k meshes, the 10k thumbnail, the reference JPEGs, the rigged 10k and 3k, and catalogue.json (bun bin/library.ts), the catalogue tosijs-3d's bestiary reads. Not published: the full-detail meshes (30 to 80 MB, over Cloudflare Pages' 25 MiB file limit), the reference PNGs, .blend files, the Meshy task logs (_meshy/), earlier rig versions and review videos (archive/), the sheets given to Gemini (_sources/), and _work/. 'entries' is the catalogue's hand-kept half: name, the reference sheet's number, the body plan it rigs on, tags.",
   "publish": [
-    "*/*-10k.glb",
-    "*/*-3k.glb",
+    "*/*k.glb",
     "*/*-10k-thumb.png",
     "*/*-reference*.jpg",
-    "*/rigged/*-rigged-10k.glb",
-    "*/rigged/*-rigged-3k.glb",
-    "bestiary.json"
+    "*/*-reference*.jpeg",
+    "*/rigged/*-rigged-*k.glb",
+    "*/rigged/*-*k-rigged.glb",
+    "catalogue.json"
   ],
   "exclude": [
     "**/archive/**",
-    "**/_meshy/**",
-    "**/_sources/**",
-    "_work/**"
+    "**/_*/**",
+    "*-full.glb",
+    "*-2M.glb",
+    "*.blend",
+    "*.blend1"
   ],
-  "creatures": {
+  "entries": {
     "german-shepherd": {
       "name": "German Shepherd",
       "sheet": 1,
@@ -368,16 +370,6 @@
         "swimming"
       ]
     },
-    "winged-demon": {
-      "name": "Winged Demon",
-      "sheet": 40,
-      "plan": "two legs and wings",
-      "tags": [
-        "fantasy",
-        "demon",
-        "flying"
-      ]
-    },
     "indian-elephant": {
       "name": "Indian Elephant",
       "sheet": 41,
@@ -473,6 +465,61 @@
         "owl",
         "stylized"
       ]
+    },
+    "beholder": {
+      "name": "Beholder",
+      "plan": "floater",
+      "tags": [
+        "fantasy",
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "centaur": {
+      "name": "Centaur",
+      "plan": "four-legged with a person",
+      "tags": [
+        "fantasy",
+        "horse",
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "ghost": {
+      "name": "Ghost",
+      "plan": "floater",
+      "tags": [
+        "fantasy",
+        "undead",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D",
+      "note": "the original game's SpectreBlob"
+    },
+    "guardian-naga": {
+      "name": "Guardian naga",
+      "plan": "serpent with a person",
+      "tags": [
+        "fantasy",
+        "snake",
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "snowpup": {
+      "name": "Snow pup",
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "fox",
+        "cute",
+        "stylized"
+      ],
+      "license": "CC0 1.0",
+      "note": "rigged and animated by Claude in Blender (rigged/), the first creature test"
     }
   }
 }

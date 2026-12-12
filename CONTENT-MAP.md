@@ -461,15 +461,32 @@ A-pose, facing +Z, metres, no materials. Inputs for the universal character
 builder (auto-rig any mesh). Male and female share one topology, vertex for
 vertex.
 
-## Tonio's bestiary (`tonio/creatures/<slug>/`)
+## Tonio's library (`tonio/creatures/`, `tonio/bipeds/`, `tonio/props/`)
 
-Tonio's creatures, CC BY 4.0: a four-view reference sheet per creature (from his Gemini
-chat), the Meshy mesh it was made from remeshed to 10k and 3k triangles, and for the
-rigged ones `rigged/<slug>-rigged-10k.glb` and `-3k.glb` (rigged and animated in Blender
-by the blender-rigging skill: 41 joints on the four-legged plan, clips with their speed
-and a `once` flag in each glTF animation's extras). `bestiary.json` (`bun
-bin/bestiary.ts`) is the catalogue tosijs-3d's bestiary reads: the hand-kept half (name,
-sheet number, body plan, tags) is the `creatures` table in the folder's metadata.json,
-the rest is read off the files. The full-detail meshes are kept, not served (over
-Cloudflare Pages' 25 MiB file limit). `bin/meshy/` is the Meshy pipeline that made them
-(image to textured mesh, remeshed to 10k and 3k; the API key comes from the environment).
+Tonio's generated assets, organised by what they are, not the part they play (a raven
+can be a game's hero): one folder per subject, named by its slug, holding its reference
+sheet(s) (`<slug>-reference*.jpeg`) and its meshes named by triangle count
+(`<slug>-10k.glb`; `-full.glb` and `-2M.glb` are the originals, kept but too big for the
+CDN).
+
+- **`creatures/`**, the bestiary: everything alive that does not rig on the humanoid
+  skeleton, by body plan (four-legged, birds, fish, serpents, floaters, riders and
+  centaurs). The dog and cat have `rigged/` (Blender, blender-rigging skill: 41 joints,
+  clips with speed and once in each glTF animation's extras); so does the snow pup.
+- **`bipeds/`**: everything that rigs on the humanoid skeleton: people, humanoid monsters,
+  anthropomorphic animals, bipedal mechs.
+- **`props/`**: vehicles, weapons, scenery.
+
+Each section's metadata.json holds the publish rules and `entries`, the catalogue's
+hand-kept half (name, plan or kind, tags, license, made_for); `bun bin/library.ts`
+writes each section's `catalogue.json` from that and the files (triangles, joints,
+clips), which the tosijs-3d content library reads. CC BY 4.0 from the tonio namespace,
+except where a subject's own metadata.json says otherwise: the set first released in
+`tonio/ai` stays CC0 there and here (`tonio/ai` keeps its files and URLs: tosijs-3d and
+Dramatis load them), and Prince of Destruction 3D's subjects (copied from
+`pod-3d/assets`, which keeps its own) carry `x-made-for: Prince of Destruction 3D`.
+PoD's manifest calls some of its meshes rigged: pod-3d rigs them at load, the files
+are not skinned. `_meshy-rig/` (Meshy's rig on a Mixamo skeleton) is never published.
+`local/inventory/` (untracked) has the inventory these were gathered from and a log of
+every move and copy. `bin/meshy/` is the Meshy pipeline (image to textured mesh,
+remeshed to 10k and 3k; the key from the environment).

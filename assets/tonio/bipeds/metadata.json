@@ -1,0 +1,814 @@
+{
+  "note": "Tonio's bipeds: everything that rigs on the humanoid skeleton (people, humanoid monsters, anthropomorphic animals, bipedal mechs), whatever part it plays: one folder per subject, its slug. Each holds the reference sheet(s) it was or will be made from (<slug>-reference*.jpeg) and its meshes, named by triangle count (<slug>-10k.glb; -full.glb and -2M.glb are the originals, too big for the CDN and not published). CC BY 4.0 from the tonio namespace, except folders whose own metadata.json says otherwise: the set first released in tonio/ai stays CC0, and Prince of Destruction 3D's carry an x-made-for header. tonio/ai keeps its own files and URLs (tosijs-3d and Dramatis load them); this is the organised library. _meshy-rig/ holds Meshy's rig on a Mixamo skeleton, never published. 'entries' is the catalogue's hand-kept half (bun bin/library.ts writes catalogue.json).",
+  "publish": [
+    "*/*k.glb",
+    "*/*-reference*.jpeg",
+    "*/*-reference*.jpg",
+    "*/rigged/*-rigged-*k.glb",
+    "catalogue.json"
+  ],
+  "exclude": [
+    "**/archive/**",
+    "**/_*/**",
+    "*-full.glb",
+    "*-2M.glb",
+    "*.blend",
+    "*.blend1"
+  ],
+  "entries": {
+    "ada": {
+      "name": "Ada, a hero (the Mage)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "african-american-female": {
+      "name": "African-American female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "african-american"
+      ],
+      "license": "CC0 1.0"
+    },
+    "african-american-female-spacesuit": {
+      "name": "African-American female, spacesuit",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "spacesuit",
+        "african-american"
+      ],
+      "license": "CC0 1.0"
+    },
+    "african-american-male": {
+      "name": "African-American male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "african-american"
+      ],
+      "license": "CC0 1.0"
+    },
+    "ancient-monk": {
+      "name": "Ancient monk",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "ariosto-manga": {
+      "name": "Ariosto (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "asian-female": {
+      "name": "Asian female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "asian"
+      ],
+      "license": "CC0 1.0"
+    },
+    "astronaut": {
+      "name": "Astronaut",
+      "kind": "person",
+      "tags": [
+        "person",
+        "spacesuit"
+      ]
+    },
+    "boffin-female-manga": {
+      "name": "Boffin female (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "businessman-manga": {
+      "name": "Businessman (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "businesswoman-manga": {
+      "name": "Businesswoman (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "butler-manga": {
+      "name": "Butler (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "celtic-female": {
+      "name": "Celtic female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "celtic"
+      ],
+      "license": "CC0 1.0"
+    },
+    "central-african-female": {
+      "name": "Central african female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "central-african"
+      ],
+      "license": "CC0 1.0"
+    },
+    "central-african-male": {
+      "name": "Central african male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "central-african"
+      ],
+      "license": "CC0 1.0"
+    },
+    "central-european-female": {
+      "name": "Central european female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "central-european"
+      ],
+      "license": "CC0 1.0"
+    },
+    "central-european-male": {
+      "name": "Central european male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "central-european"
+      ],
+      "license": "CC0 1.0"
+    },
+    "chubby-weasel": {
+      "name": "Chubby weasel",
+      "kind": "anthropomorphic animal",
+      "tags": [
+        "animal"
+      ]
+    },
+    "demon": {
+      "name": "Demon",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "demonic-knight": {
+      "name": "Demonic knight",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "demonic-man-at-arms": {
+      "name": "Demonic man at arms",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "demonic-soldier": {
+      "name": "Demonic soldier",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "doctor-manga": {
+      "name": "Doctor (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "dowager-manga": {
+      "name": "Dowager (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "dunnigan": {
+      "name": "Dunnigan",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "eurasian-male": {
+      "name": "Eurasian male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "eurasian"
+      ],
+      "license": "CC0 1.0"
+    },
+    "eurasian-male-spacesuit": {
+      "name": "Eurasian male, spacesuit",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "spacesuit",
+        "eurasian"
+      ],
+      "license": "CC0 1.0"
+    },
+    "evil-prettyboy-manga": {
+      "name": "Evil pretty boy (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "female-troubador": {
+      "name": "Female troubador",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "french-maid-manga": {
+      "name": "French maid (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "goblin": {
+      "name": "Goblin",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "gumshoe-male-manga": {
+      "name": "Gumshoe male (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "handyman-manga": {
+      "name": "Handyman (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "hobgoblin": {
+      "name": "Hobgoblin",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "humanoid-robot-manga": {
+      "name": "Humanoid robot (manga)",
+      "kind": "mech",
+      "tags": [
+        "mech",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "islander-female": {
+      "name": "Islander female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "islander"
+      ],
+      "license": "CC0 1.0"
+    },
+    "islander-male": {
+      "name": "Islander male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "islander"
+      ],
+      "license": "CC0 1.0"
+    },
+    "khoisan-female": {
+      "name": "Khoisan female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "khoisan"
+      ],
+      "license": "CC0 1.0"
+    },
+    "khoisan-male": {
+      "name": "Khoisan male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "khoisan"
+      ],
+      "license": "CC0 1.0"
+    },
+    "knight": {
+      "name": "Knight",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "male-troubador": {
+      "name": "Male troubador",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "medic-female-manga": {
+      "name": "Medic female (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "medic-male-manga": {
+      "name": "Medic male (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "medieval-peasant-soldier-manga": {
+      "name": "Medieval peasant soldier (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga",
+        "medieval"
+      ],
+      "license": "CC0 1.0"
+    },
+    "middle-eastern-female": {
+      "name": "Middle eastern female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "middle-eastern"
+      ],
+      "license": "CC0 1.0"
+    },
+    "middle-eastern-male": {
+      "name": "Middle eastern male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "middle-eastern"
+      ],
+      "license": "CC0 1.0"
+    },
+    "military-mech-manga": {
+      "name": "Military mech (manga)",
+      "kind": "mech",
+      "tags": [
+        "mech",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "mouser": {
+      "name": "Mouser (an early male Thysa, superseded)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "nanoc": {
+      "name": "Nanoc, a hero",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "native-american-female": {
+      "name": "Native american female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "native-american"
+      ],
+      "license": "CC0 1.0"
+    },
+    "native-american-male": {
+      "name": "Native american male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "native-american"
+      ],
+      "license": "CC0 1.0"
+    },
+    "nordic-male": {
+      "name": "Nordic male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "nordic"
+      ],
+      "license": "CC0 1.0"
+    },
+    "ogre": {
+      "name": "Ogre",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D",
+      "note": "the mesh is PoD's ogre, the sheet its ogre warrior"
+    },
+    "ogre-shaman": {
+      "name": "Ogre shaman",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "old-female-peasant": {
+      "name": "Old female peasant",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "old-male-peasant": {
+      "name": "Old male peasant",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "peasant-boy": {
+      "name": "Peasant boy",
+      "kind": "person",
+      "tags": [
+        "person",
+        "boy",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "peasant-female": {
+      "name": "Peasant female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "peasant-girl": {
+      "name": "Peasant girl",
+      "kind": "person",
+      "tags": [
+        "person",
+        "girl",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "peasant-male": {
+      "name": "Peasant male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "pod": {
+      "name": "Pod, the boss (Podman)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "police-mech-manga": {
+      "name": "Police mech (manga)",
+      "kind": "mech",
+      "tags": [
+        "mech",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "princess": {
+      "name": "Princess",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction",
+        "medieval"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "rake-manga": {
+      "name": "Rake (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "schoolgirl-manga": {
+      "name": "Schoolgirl (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ]
+    },
+    "silli": {
+      "name": "Silli, a hero (the Nelph)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "skinny-weasel": {
+      "name": "Skinny weasel",
+      "kind": "anthropomorphic animal",
+      "tags": [
+        "animal"
+      ]
+    },
+    "space-weasel": {
+      "name": "Space weasel",
+      "kind": "anthropomorphic animal",
+      "tags": [
+        "animal",
+        "spacesuit"
+      ],
+      "license": "CC0 1.0"
+    },
+    "special-forces-male-manga": {
+      "name": "Special forces male (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "specter": {
+      "name": "Specter",
+      "kind": "undead",
+      "tags": [
+        "undead",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D",
+      "note": "PoD's manifest names the sheet wraith; both are the original game's Spectre"
+    },
+    "spinster-manga": {
+      "name": "Spinster (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "spy-female-manga": {
+      "name": "Spy female (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "swat-female-manga": {
+      "name": "Swat female (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "swat-male-manga": {
+      "name": "Swat male (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "taikonaut": {
+      "name": "Taikonaut",
+      "kind": "person",
+      "tags": [
+        "person",
+        "spacesuit"
+      ]
+    },
+    "tech-female-manga": {
+      "name": "Tech female (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "tech-male-manga": {
+      "name": "Tech male (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "thysa": {
+      "name": "Thysa, a hero",
+      "kind": "person",
+      "tags": [
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "tosi-zombie": {
+      "name": "Tosi zombie",
+      "kind": "undead",
+      "tags": [
+        "undead"
+      ]
+    },
+    "tycoon-male-manga": {
+      "name": "Tycoon male (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "manga"
+      ],
+      "license": "CC0 1.0"
+    },
+    "west-african-female": {
+      "name": "West african female",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "west-african"
+      ],
+      "license": "CC0 1.0"
+    },
+    "west-african-male": {
+      "name": "West african male",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "west-african"
+      ],
+      "license": "CC0 1.0"
+    },
+    "winged-demon": {
+      "name": "Winged demon",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster"
+      ],
+      "sheet": 40
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "note": "Tonio's props: vehicles, weapons and scenery, one folder per subject (reference sheets, meshes by triangle count). CC BY 4.0 from the tonio namespace, except folders whose own metadata.json says otherwise (CC0 for the set first released in tonio/ai; Prince of Destruction 3D's carry an x-made-for header). 'entries' is the catalogue's hand-kept half (bun bin/library.ts writes catalogue.json).",
+  "publish": [
+    "*/*k.glb",
+    "*/*-reference*.jpeg",
+    "*/*-reference*.jpg",
+    "catalogue.json"
+  ],
+  "exclude": [
+    "**/archive/**",
+    "**/_*/**",
+    "*-full.glb",
+    "*-2M.glb",
+    "*.blend",
+    "*.blend1"
+  ],
+  "entries": {
+    "browning-gp1935": {
+      "name": "Browning GP 1935 pistol",
+      "kind": "weapon",
+      "tags": [
+        "weapon"
+      ]
+    },
+    "compound-bow": {
+      "name": "Compound bow",
+      "kind": "weapon",
+      "tags": [
+        "weapon"
+      ]
+    },
+    "knights-broadsword": {
+      "name": "Knight's broadsword",
+      "kind": "weapon",
+      "tags": [
+        "weapon",
+        "medieval"
+      ]
+    },
+    "m16-assault-rifle": {
+      "name": "M16 assault rifle",
+      "kind": "weapon",
+      "tags": [
+        "weapon"
+      ]
+    },
+    "weapon-sheets": {
+      "name": "Weapon sheets",
+      "kind": "weapon",
+      "tags": [
+        "weapon",
+        "sheets"
+      ]
+    },
+    "helijet": {
+      "name": "Helijet",
+      "kind": "vehicle",
+      "tags": [
+        "vehicle",
+        "aircraft"
+      ],
+      "license": "CC0 1.0"
+    },
+    "hexapod-exoskeleton": {
+      "name": "Hexapod exoskeleton",
+      "kind": "vehicle",
+      "tags": [
+        "vehicle",
+        "walker"
+      ],
+      "license": "CC0 1.0"
+    },
+    "sopwith-camel": {
+      "name": "Sopwith Camel F.1",
+      "kind": "vehicle",
+      "tags": [
+        "vehicle",
+        "aircraft",
+        "biplane"
+      ],
+      "license": "CC0 1.0"
+    },
+    "willys-jeep": {
+      "name": "Willys jeep",
+      "kind": "vehicle",
+      "tags": [
+        "vehicle",
+        "car"
+      ]
+    },
+    "monolith": {
+      "name": "Monolith",
+      "kind": "scenery",
+      "tags": [
+        "scenery",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "stone-altar": {
+      "name": "Stone altar",
+      "kind": "scenery",
+      "tags": [
+        "scenery",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    }
+  }
+}
