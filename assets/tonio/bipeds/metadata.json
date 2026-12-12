@@ -115,6 +115,16 @@
       ],
       "license": "CC0 1.0"
     },
+    "boffin-male-manga": {
+      "name": "Science nerd (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "manga",
+        "scientist"
+      ]
+    },
     "businessman-manga": {
       "name": "Businessman (manga)",
       "kind": "person",
@@ -711,6 +721,16 @@
       ],
       "made_for": "Stir Fried Beetles"
     },
+    "sami-male": {
+      "name": "Sami man",
+      "kind": "person",
+      "tags": [
+        "person",
+        "male",
+        "sami",
+        "nordic"
+      ]
+    },
     "schoolgirl-manga": {
       "name": "Schoolgirl (manga)",
       "kind": "person",
@@ -895,6 +915,42 @@
       ],
       "made_for": "Stir Fried Beetles"
     },
+    "wererat": {
+      "name": "Were-rat in a mail shirt",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "rat",
+        "were",
+        "fantasy",
+        "tail"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "wererat-black": {
+      "name": "Black were-rat in leathers",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "rat",
+        "were",
+        "fantasy",
+        "tail"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "wererat-white": {
+      "name": "White were-rat in a robe",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "rat",
+        "were",
+        "fantasy",
+        "tail"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
     "west-african-female": {
       "name": "West african female",
       "kind": "person",
@@ -915,6 +971,16 @@
       ],
       "license": "CC0 1.0"
     },
+    "widow-manga": {
+      "name": "Aged widow (manga)",
+      "kind": "person",
+      "tags": [
+        "person",
+        "female",
+        "manga",
+        "elderly"
+      ]
+    },
     "winged-demon": {
       "name": "Winged demon",
       "kind": "humanoid monster",
@@ -922,6 +988,132 @@
         "monster"
       ],
       "sheet": 40
+    },
+    "zombie-barista": {
+      "name": "Zombie barista",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-bloodstained": {
+      "name": "Zombie in bloodstained rags",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-businessman": {
+      "name": "Zombie businessman",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-businesswoman": {
+      "name": "Zombie businesswoman",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-cheerleader": {
+      "name": "Zombie cheerleader",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-delivery": {
+      "name": "Zombie delivery driver",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-fast-food": {
+      "name": "Zombie fast-food worker",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-golfer": {
+      "name": "Zombie golfer",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-letterman": {
+      "name": "Zombie in a letterman jacket",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-nurse": {
+      "name": "Zombie nurse",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-police": {
+      "name": "Zombie police officer",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-slacker": {
+      "name": "Zombie slacker",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-smiley-cap": {
+      "name": "Zombie in a smiley T-shirt and red cap",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
+    },
+    "zombie-torn-shirt": {
+      "name": "Zombie in torn pants and a ragged shirt",
+      "kind": "zombie",
+      "tags": [
+        "zombie",
+        "undead",
+        "modern"
+      ]
     }
   }
 }
