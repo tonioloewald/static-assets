@@ -66,6 +66,18 @@
       ],
       "made_for": "Prince of Destruction 3D"
     },
+    "aquatic-space-soldier": {
+      "name": "Aquatic space soldier (Squat class)",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "alien",
+        "aquatic"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
     "ariosto-manga": {
       "name": "Ariosto (manga)",
       "kind": "person",
@@ -309,6 +321,18 @@
       ],
       "made_for": "Prince of Destruction 3D"
     },
+    "grey-alien-space-soldier": {
+      "name": "Grey alien legionnaire (Legion Étrangère)",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "alien",
+        "grey"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
     "gumshoe-male-manga": {
       "name": "Gumshoe male (manga)",
       "kind": "person",
@@ -395,6 +419,32 @@
         "medieval"
       ],
       "made_for": "Prince of Destruction 3D"
+    },
+    "leopard-space-soldier": {
+      "name": "Leopard-spotted cat space soldier (Tora class)",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "cat",
+        "feline",
+        "tail"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
+    "lizard-space-soldier": {
+      "name": "Lizard space soldier (Komodo class)",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "lizard",
+        "reptile",
+        "tail"
+      ],
+      "made_for": "Stir Fried Beetles"
     },
     "male-troubador": {
       "name": "Male troubador",
@@ -555,15 +605,17 @@
       ],
       "made_for": "Prince of Destruction 3D"
     },
-    "orc-warlord": {
-      "name": "Orc warlord",
-      "kind": "humanoid monster",
+    "patriot-space-soldier": {
+      "name": "Patriot-class space soldier",
+      "kind": "space soldier",
       "tags": [
-        "monster",
-        "orc",
-        "fantasy"
+        "sci-fi",
+        "space suit",
+        "armour",
+        "human",
+        "male"
       ],
-      "note": "no reference sheet here yet"
+      "made_for": "Stir Fried Beetles"
     },
     "peasant-boy": {
       "name": "Peasant boy",
@@ -645,6 +697,19 @@
         "manga"
       ],
       "license": "CC0 1.0"
+    },
+    "roman-vampire-space-soldier": {
+      "name": "Roman vampire space soldier (Legio class)",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "vampire",
+        "undead",
+        "roman"
+      ],
+      "made_for": "Stir Fried Beetles"
     },
     "schoolgirl-manga": {
       "name": "Schoolgirl (manga)",
@@ -775,6 +840,20 @@
       ],
       "made_for": "Prince of Destruction 3D"
     },
+    "tiger-space-soldier": {
+      "name": "Tiger space soldier (Tora class)",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "cat",
+        "feline",
+        "tiger",
+        "tail"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
     "tosi-zombie": {
       "name": "Tosi zombie",
       "kind": "undead",
@@ -791,6 +870,30 @@
         "manga"
       ],
       "license": "CC0 1.0"
+    },
+    "vampire-space-soldier": {
+      "name": "Vampire space soldier (Dracula class)",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "vampire",
+        "undead"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
+    "vanguard-space-soldier": {
+      "name": "Vanguard-class space soldier",
+      "kind": "space soldier",
+      "tags": [
+        "sci-fi",
+        "space suit",
+        "armour",
+        "human",
+        "female"
+      ],
+      "made_for": "Stir Fried Beetles"
     },
     "west-african-female": {
       "name": "West african female",

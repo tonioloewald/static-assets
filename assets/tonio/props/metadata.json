@@ -32,12 +32,45 @@
         "weapon"
       ]
     },
+    "captured-patriots-frigate": {
+      "name": "Captured Patriots-class frigate (pirates)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
+    "chateau-cruiser": {
+      "name": "Cruiser Château de l'Espace (Chateau class)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
     "compound-bow": {
       "name": "Compound bow",
       "kind": "weapon",
       "tags": [
         "weapon"
       ]
+    },
+    "emergency-cruiser": {
+      "name": "Space cruiser Red Vanguard (Emergency Responder class)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
     },
     "helijet": {
       "name": "Helijet",
@@ -56,6 +89,17 @@
         "walker"
       ],
       "license": "CC0 1.0"
+    },
+    "imperial-panther": {
+      "name": "Imperial Panther (Tora-Tora class)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
     },
     "knights-broadsword": {
       "name": "Knight's broadsword",
@@ -81,6 +125,50 @@
       ],
       "made_for": "Prince of Destruction 3D"
     },
+    "patriots-battleship": {
+      "name": "Battleship Rebel-One (Confederate Patriots class)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
+    "red-tiger-battleship": {
+      "name": "Battleship Red Tiger (Socialist Patriot class)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
+    "roman-battleship": {
+      "name": "Battleship Aeterna (Imperial Roman class)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
+    "socialist-battleship": {
+      "name": "Battleship Red October (Socialist Patriot class)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
+    },
     "sopwith-camel": {
       "name": "Sopwith Camel F.1",
       "kind": "vehicle",
@@ -99,6 +187,17 @@
         "prince of destruction"
       ],
       "made_for": "Prince of Destruction 3D"
+    },
+    "volant-battlecruiser": {
+      "name": "Battlecruiser Volant (bio-mechanical)",
+      "kind": "starship",
+      "tags": [
+        "vehicle",
+        "starship",
+        "space",
+        "sci-fi"
+      ],
+      "made_for": "Stir Fried Beetles"
     },
     "weapon-sheets": {
       "name": "Weapon sheets",

@@ -18,6 +18,132 @@
     "*.blend1"
   ],
   "entries": {
+    "beholder": {
+      "name": "Beholder",
+      "plan": "floater",
+      "tags": [
+        "fantasy",
+        "monster",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "bluefin-tuna": {
+      "name": "Bluefin Tuna",
+      "sheet": 8,
+      "plan": "fish (side to side)",
+      "tags": [
+        "fish",
+        "swimming"
+      ]
+    },
+    "bottlenose-dolphin": {
+      "name": "Bottlenose Dolphin",
+      "sheet": 5,
+      "plan": "fish (up and down)",
+      "tags": [
+        "mammal",
+        "cetacean",
+        "swimming"
+      ]
+    },
+    "brachiosaurus": {
+      "name": "Brachiosaurus",
+      "sheet": 20,
+      "plan": "four-legged",
+      "tags": [
+        "dinosaur",
+        "sauropod"
+      ]
+    },
+    "british-shorthair-cat": {
+      "name": "British Shorthair Cat",
+      "sheet": 16,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "cat",
+        "pet"
+      ]
+    },
+    "brown-bat": {
+      "name": "Brown Bat",
+      "sheet": 22,
+      "plan": "bat",
+      "tags": [
+        "mammal",
+        "flying"
+      ]
+    },
+    "brown-bear": {
+      "name": "Brown Bear",
+      "sheet": 12,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "bear"
+      ]
+    },
+    "brown-rat": {
+      "name": "Brown Rat",
+      "sheet": 11,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "rodent"
+      ]
+    },
+    "canada-goose": {
+      "name": "Canada Goose",
+      "sheet": 47,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "waterfowl",
+        "flying"
+      ]
+    },
+    "centaur": {
+      "name": "Centaur",
+      "plan": "four-legged with a person",
+      "tags": [
+        "fantasy",
+        "horse",
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "dragon-four-legged": {
+      "name": "Dragon",
+      "sheet": 37,
+      "plan": "four-legged with wings",
+      "tags": [
+        "fantasy",
+        "dragon",
+        "flying"
+      ]
+    },
+    "emperor-scorpion": {
+      "name": "Emperor Scorpion",
+      "sheet": 30,
+      "plan": "legs round a body",
+      "tags": [
+        "arachnid",
+        "scorpion",
+        "venomous"
+      ]
+    },
+    "flamingo": {
+      "name": "American Flamingo",
+      "sheet": 46,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "wader",
+        "flying"
+      ]
+    },
     "german-shepherd": {
       "name": "German Shepherd",
       "sheet": 1,
@@ -26,6 +152,163 @@
         "mammal",
         "dog",
         "pet"
+      ]
+    },
+    "ghost": {
+      "name": "Ghost",
+      "plan": "floater",
+      "tags": [
+        "fantasy",
+        "undead",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D",
+      "note": "the original game's SpectreBlob"
+    },
+    "giant-zombie-rat": {
+      "name": "Giant Zombie Rat",
+      "sheet": 18,
+      "plan": "four-legged",
+      "tags": [
+        "fantasy",
+        "undead",
+        "rodent"
+      ]
+    },
+    "giraffe": {
+      "name": "Giraffe",
+      "sheet": 25,
+      "plan": "four-legged",
+      "tags": [
+        "mammal"
+      ]
+    },
+    "gorilla": {
+      "name": "Silverback Gorilla",
+      "sheet": 44,
+      "plan": "ape",
+      "tags": [
+        "mammal",
+        "primate",
+        "ape"
+      ]
+    },
+    "great-white-shark": {
+      "name": "Great White Shark",
+      "sheet": 7,
+      "plan": "fish (side to side)",
+      "tags": [
+        "fish",
+        "shark",
+        "swimming"
+      ]
+    },
+    "guardian-naga": {
+      "name": "Guardian naga",
+      "plan": "serpent with a person",
+      "tags": [
+        "fantasy",
+        "snake",
+        "person",
+        "prince of destruction"
+      ],
+      "made_for": "Prince of Destruction 3D"
+    },
+    "herring-gull": {
+      "name": "Herring Gull",
+      "sheet": 26,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "seabird",
+        "flying"
+      ]
+    },
+    "humpback-whale": {
+      "name": "Humpback Whale",
+      "sheet": 6,
+      "plan": "fish (up and down)",
+      "tags": [
+        "mammal",
+        "cetacean",
+        "swimming"
+      ]
+    },
+    "indian-elephant": {
+      "name": "Indian Elephant",
+      "sheet": 41,
+      "plan": "four-legged",
+      "tags": [
+        "mammal",
+        "elephant"
+      ]
+    },
+    "komodo-dragon": {
+      "name": "Komodo Dragon",
+      "sheet": 14,
+      "plan": "four-legged (sprawling)",
+      "tags": [
+        "reptile",
+        "lizard"
+      ]
+    },
+    "mounted-cowboy": {
+      "name": "Mounted Cowboy",
+      "sheet": 32,
+      "plan": "rider",
+      "tags": [
+        "person",
+        "horse",
+        "western"
+      ]
+    },
+    "mounted-knight": {
+      "name": "Mounted Knight",
+      "sheet": 31,
+      "plan": "rider",
+      "tags": [
+        "person",
+        "horse",
+        "medieval"
+      ]
+    },
+    "naga": {
+      "name": "Naga",
+      "sheet": 36,
+      "plan": "serpent with a person",
+      "tags": [
+        "fantasy",
+        "snake",
+        "person"
+      ]
+    },
+    "octopus": {
+      "name": "Octopus",
+      "sheet": 9,
+      "plan": "octopus",
+      "tags": [
+        "cephalopod",
+        "swimming"
+      ]
+    },
+    "pegasus": {
+      "name": "Pegasus",
+      "sheet": 15,
+      "plan": "four-legged with wings",
+      "tags": [
+        "fantasy",
+        "horse",
+        "flying"
+      ]
+    },
+    "pteranodon": {
+      "name": "Pteranodon",
+      "sheet": 29,
+      "plan": "bat",
+      "tags": [
+        "reptile",
+        "pterosaur",
+        "flying"
       ]
     },
     "rattlesnake": {
@@ -48,198 +331,13 @@
         "flying"
       ]
     },
-    "red-tailed-hawk": {
-      "name": "Red-tailed Hawk",
-      "sheet": 4,
+    "red-crowned-crane": {
+      "name": "Red-crowned Crane",
+      "sheet": 28,
       "plan": "bird",
       "tags": [
         "bird",
-        "raptor",
-        "flying"
-      ]
-    },
-    "bottlenose-dolphin": {
-      "name": "Bottlenose Dolphin",
-      "sheet": 5,
-      "plan": "fish (up and down)",
-      "tags": [
-        "mammal",
-        "cetacean",
-        "swimming"
-      ]
-    },
-    "humpback-whale": {
-      "name": "Humpback Whale",
-      "sheet": 6,
-      "plan": "fish (up and down)",
-      "tags": [
-        "mammal",
-        "cetacean",
-        "swimming"
-      ]
-    },
-    "great-white-shark": {
-      "name": "Great White Shark",
-      "sheet": 7,
-      "plan": "fish (side to side)",
-      "tags": [
-        "fish",
-        "shark",
-        "swimming"
-      ]
-    },
-    "bluefin-tuna": {
-      "name": "Bluefin Tuna",
-      "sheet": 8,
-      "plan": "fish (side to side)",
-      "tags": [
-        "fish",
-        "swimming"
-      ]
-    },
-    "octopus": {
-      "name": "Octopus",
-      "sheet": 9,
-      "plan": "octopus",
-      "tags": [
-        "cephalopod",
-        "swimming"
-      ]
-    },
-    "tarantula": {
-      "name": "Tarantula",
-      "sheet": 10,
-      "plan": "legs round a body",
-      "tags": [
-        "arachnid",
-        "spider"
-      ]
-    },
-    "brown-rat": {
-      "name": "Brown Rat",
-      "sheet": 11,
-      "plan": "four-legged",
-      "tags": [
-        "mammal",
-        "rodent"
-      ]
-    },
-    "brown-bear": {
-      "name": "Brown Bear",
-      "sheet": 12,
-      "plan": "four-legged",
-      "tags": [
-        "mammal",
-        "bear"
-      ]
-    },
-    "stag-beetle": {
-      "name": "Stag Beetle",
-      "sheet": 13,
-      "plan": "legs round a body",
-      "tags": [
-        "insect",
-        "beetle"
-      ]
-    },
-    "komodo-dragon": {
-      "name": "Komodo Dragon",
-      "sheet": 14,
-      "plan": "four-legged (sprawling)",
-      "tags": [
-        "reptile",
-        "lizard"
-      ]
-    },
-    "pegasus": {
-      "name": "Pegasus",
-      "sheet": 15,
-      "plan": "four-legged with wings",
-      "tags": [
-        "fantasy",
-        "horse",
-        "flying"
-      ]
-    },
-    "british-shorthair-cat": {
-      "name": "British Shorthair Cat",
-      "sheet": 16,
-      "plan": "four-legged",
-      "tags": [
-        "mammal",
-        "cat",
-        "pet"
-      ]
-    },
-    "siberian-tiger": {
-      "name": "Siberian Tiger",
-      "sheet": 17,
-      "plan": "four-legged",
-      "tags": [
-        "mammal",
-        "cat",
-        "big cat"
-      ]
-    },
-    "giant-zombie-rat": {
-      "name": "Giant Zombie Rat",
-      "sheet": 18,
-      "plan": "four-legged",
-      "tags": [
-        "fantasy",
-        "undead",
-        "rodent"
-      ]
-    },
-    "velociraptor": {
-      "name": "Velociraptor",
-      "sheet": 19,
-      "plan": "two legs and a tail",
-      "tags": [
-        "dinosaur"
-      ]
-    },
-    "brachiosaurus": {
-      "name": "Brachiosaurus",
-      "sheet": 20,
-      "plan": "four-legged",
-      "tags": [
-        "dinosaur",
-        "sauropod"
-      ]
-    },
-    "t-rex": {
-      "name": "Tyrannosaurus Rex",
-      "sheet": 21,
-      "plan": "two legs and a tail",
-      "tags": [
-        "dinosaur"
-      ]
-    },
-    "brown-bat": {
-      "name": "Brown Bat",
-      "sheet": 22,
-      "plan": "bat",
-      "tags": [
-        "mammal",
-        "flying"
-      ]
-    },
-    "giraffe": {
-      "name": "Giraffe",
-      "sheet": 25,
-      "plan": "four-legged",
-      "tags": [
-        "mammal"
-      ]
-    },
-    "herring-gull": {
-      "name": "Herring Gull",
-      "sheet": 26,
-      "plan": "bird",
-      "tags": [
-        "bird",
-        "seabird",
+        "wader",
         "flying"
       ]
     },
@@ -253,54 +351,31 @@
         "antlers"
       ]
     },
-    "red-crowned-crane": {
-      "name": "Red-crowned Crane",
-      "sheet": 28,
+    "red-rock-crab": {
+      "name": "Red Rock Crab",
+      "sheet": 35,
+      "plan": "legs round a body",
+      "tags": [
+        "crustacean",
+        "crab"
+      ]
+    },
+    "red-tailed-hawk": {
+      "name": "Red-tailed Hawk",
+      "sheet": 4,
       "plan": "bird",
       "tags": [
         "bird",
-        "wader",
+        "raptor",
         "flying"
       ]
     },
-    "pteranodon": {
-      "name": "Pteranodon",
-      "sheet": 29,
-      "plan": "bat",
+    "rhinoceros": {
+      "name": "Indian Rhinoceros",
+      "sheet": 42,
+      "plan": "four-legged",
       "tags": [
-        "reptile",
-        "pterosaur",
-        "flying"
-      ]
-    },
-    "emperor-scorpion": {
-      "name": "Emperor Scorpion",
-      "sheet": 30,
-      "plan": "legs round a body",
-      "tags": [
-        "arachnid",
-        "scorpion",
-        "venomous"
-      ]
-    },
-    "mounted-knight": {
-      "name": "Mounted Knight",
-      "sheet": 31,
-      "plan": "rider",
-      "tags": [
-        "person",
-        "horse",
-        "medieval"
-      ]
-    },
-    "mounted-cowboy": {
-      "name": "Mounted Cowboy",
-      "sheet": 32,
-      "plan": "rider",
-      "tags": [
-        "person",
-        "horse",
-        "western"
+        "mammal"
       ]
     },
     "saddled-horse": {
@@ -313,52 +388,14 @@
         "mount"
       ]
     },
-    "tree-frog": {
-      "name": "Tree Frog",
-      "sheet": 34,
-      "plan": "four-legged (hopping)",
+    "saltwater-crocodile": {
+      "name": "Saltwater Crocodile",
+      "sheet": 43,
+      "plan": "four-legged (sprawling)",
       "tags": [
-        "amphibian",
-        "frog"
-      ]
-    },
-    "red-rock-crab": {
-      "name": "Red Rock Crab",
-      "sheet": 35,
-      "plan": "legs round a body",
-      "tags": [
-        "crustacean",
-        "crab"
-      ]
-    },
-    "naga": {
-      "name": "Naga",
-      "sheet": 36,
-      "plan": "serpent with a person",
-      "tags": [
-        "fantasy",
-        "snake",
-        "person"
-      ]
-    },
-    "dragon-four-legged": {
-      "name": "Dragon",
-      "sheet": 37,
-      "plan": "four-legged with wings",
-      "tags": [
-        "fantasy",
-        "dragon",
-        "flying"
-      ]
-    },
-    "wyvern": {
-      "name": "Wyvern",
-      "sheet": 38,
-      "plan": "two legs and wings",
-      "tags": [
-        "fantasy",
-        "dragon",
-        "flying"
+        "reptile",
+        "crocodilian",
+        "swimming"
       ]
     },
     "sea-nettle-jellyfish": {
@@ -370,41 +407,36 @@
         "swimming"
       ]
     },
-    "indian-elephant": {
-      "name": "Indian Elephant",
-      "sheet": 41,
+    "siberian-tiger": {
+      "name": "Siberian Tiger",
+      "sheet": 17,
       "plan": "four-legged",
       "tags": [
         "mammal",
-        "elephant"
+        "cat",
+        "big cat"
       ]
     },
-    "rhinoceros": {
-      "name": "Indian Rhinoceros",
-      "sheet": 42,
+    "snowpup": {
+      "name": "Snow pup",
       "plan": "four-legged",
       "tags": [
-        "mammal"
-      ]
-    },
-    "saltwater-crocodile": {
-      "name": "Saltwater Crocodile",
-      "sheet": 43,
-      "plan": "four-legged (sprawling)",
-      "tags": [
-        "reptile",
-        "crocodilian",
-        "swimming"
-      ]
-    },
-    "gorilla": {
-      "name": "Silverback Gorilla",
-      "sheet": 44,
-      "plan": "ape",
-      "tags": [
         "mammal",
-        "primate",
-        "ape"
+        "fox",
+        "cute",
+        "stylized"
+      ],
+      "license": "CC0 1.0",
+      "note": "rigged and animated by Claude in Blender (rigged/), the first creature test"
+    },
+    "snowy-owl": {
+      "name": "Snowy Owl",
+      "sheet": 49,
+      "plan": "bird",
+      "tags": [
+        "bird",
+        "owl",
+        "flying"
       ]
     },
     "spider-monkey": {
@@ -417,42 +449,30 @@
         "monkey"
       ]
     },
-    "flamingo": {
-      "name": "American Flamingo",
-      "sheet": 46,
-      "plan": "bird",
+    "stag-beetle": {
+      "name": "Stag Beetle",
+      "sheet": 13,
+      "plan": "legs round a body",
       "tags": [
-        "bird",
-        "wader",
-        "flying"
+        "insect",
+        "beetle"
       ]
     },
-    "canada-goose": {
-      "name": "Canada Goose",
-      "sheet": 47,
-      "plan": "bird",
+    "t-rex": {
+      "name": "Tyrannosaurus Rex",
+      "sheet": 21,
+      "plan": "two legs and a tail",
       "tags": [
-        "bird",
-        "waterfowl",
-        "flying"
+        "dinosaur"
       ]
     },
-    "tree-sloth": {
-      "name": "Three-toed Sloth",
-      "sheet": 48,
-      "plan": "ape",
+    "tarantula": {
+      "name": "Tarantula",
+      "sheet": 10,
+      "plan": "legs round a body",
       "tags": [
-        "mammal"
-      ]
-    },
-    "snowy-owl": {
-      "name": "Snowy Owl",
-      "sheet": 49,
-      "plan": "bird",
-      "tags": [
-        "bird",
-        "owl",
-        "flying"
+        "arachnid",
+        "spider"
       ]
     },
     "tosi-owl": {
@@ -466,60 +486,51 @@
         "stylized"
       ]
     },
-    "beholder": {
-      "name": "Beholder",
-      "plan": "floater",
+    "tosi-owl-logo": {
+      "name": "Tosi owl, logo style",
+      "plan": "bird",
       "tags": [
-        "fantasy",
-        "monster",
-        "prince of destruction"
-      ],
-      "made_for": "Prince of Destruction 3D"
-    },
-    "centaur": {
-      "name": "Centaur",
-      "plan": "four-legged with a person",
-      "tags": [
-        "fantasy",
-        "horse",
-        "person",
-        "prince of destruction"
-      ],
-      "made_for": "Prince of Destruction 3D"
-    },
-    "ghost": {
-      "name": "Ghost",
-      "plan": "floater",
-      "tags": [
-        "fantasy",
-        "undead",
-        "prince of destruction"
-      ],
-      "made_for": "Prince of Destruction 3D",
-      "note": "the original game's SpectreBlob"
-    },
-    "guardian-naga": {
-      "name": "Guardian naga",
-      "plan": "serpent with a person",
-      "tags": [
-        "fantasy",
-        "snake",
-        "person",
-        "prince of destruction"
-      ],
-      "made_for": "Prince of Destruction 3D"
-    },
-    "snowpup": {
-      "name": "Snow pup",
-      "plan": "four-legged",
-      "tags": [
-        "mammal",
-        "fox",
-        "cute",
+        "bird",
+        "owl",
+        "mascot",
+        "tosijs",
         "stylized"
-      ],
-      "license": "CC0 1.0",
-      "note": "rigged and animated by Claude in Blender (rigged/), the first creature test"
+      ]
+    },
+    "tree-frog": {
+      "name": "Tree Frog",
+      "sheet": 34,
+      "plan": "four-legged (hopping)",
+      "tags": [
+        "amphibian",
+        "frog"
+      ]
+    },
+    "tree-sloth": {
+      "name": "Three-toed Sloth",
+      "sheet": 48,
+      "plan": "ape",
+      "tags": [
+        "mammal"
+      ]
+    },
+    "velociraptor": {
+      "name": "Velociraptor",
+      "sheet": 19,
+      "plan": "two legs and a tail",
+      "tags": [
+        "dinosaur"
+      ]
+    },
+    "wyvern": {
+      "name": "Wyvern",
+      "sheet": 38,
+      "plan": "two legs and wings",
+      "tags": [
+        "fantasy",
+        "dragon",
+        "flying"
+      ]
     }
   }
 }
