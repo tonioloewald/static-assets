@@ -15,6 +15,16 @@
     "*.blend1"
   ],
   "entries": {
+    "bipedal-afv": {
+      "name": "Bipedal AFV (headless walker mech)",
+      "kind": "vehicle",
+      "tags": [
+        "vehicle",
+        "walker",
+        "mech",
+        "armoured"
+      ]
+    },
     "browning-gp1935": {
       "name": "Browning GP 1935 pistol",
       "kind": "weapon",
@@ -27,29 +37,6 @@
       "kind": "weapon",
       "tags": [
         "weapon"
-      ]
-    },
-    "knights-broadsword": {
-      "name": "Knight's broadsword",
-      "kind": "weapon",
-      "tags": [
-        "weapon",
-        "medieval"
-      ]
-    },
-    "m16-assault-rifle": {
-      "name": "M16 assault rifle",
-      "kind": "weapon",
-      "tags": [
-        "weapon"
-      ]
-    },
-    "weapon-sheets": {
-      "name": "Weapon sheets",
-      "kind": "weapon",
-      "tags": [
-        "weapon",
-        "sheets"
       ]
     },
     "helijet": {
@@ -70,22 +57,19 @@
       ],
       "license": "CC0 1.0"
     },
-    "sopwith-camel": {
-      "name": "Sopwith Camel F.1",
-      "kind": "vehicle",
+    "knights-broadsword": {
+      "name": "Knight's broadsword",
+      "kind": "weapon",
       "tags": [
-        "vehicle",
-        "aircraft",
-        "biplane"
-      ],
-      "license": "CC0 1.0"
+        "weapon",
+        "medieval"
+      ]
     },
-    "willys-jeep": {
-      "name": "Willys jeep",
-      "kind": "vehicle",
+    "m16-assault-rifle": {
+      "name": "M16 assault rifle",
+      "kind": "weapon",
       "tags": [
-        "vehicle",
-        "car"
+        "weapon"
       ]
     },
     "monolith": {
@@ -97,6 +81,16 @@
       ],
       "made_for": "Prince of Destruction 3D"
     },
+    "sopwith-camel": {
+      "name": "Sopwith Camel F.1",
+      "kind": "vehicle",
+      "tags": [
+        "vehicle",
+        "aircraft",
+        "biplane"
+      ],
+      "license": "CC0 1.0"
+    },
     "stone-altar": {
       "name": "Stone altar",
       "kind": "scenery",
@@ -105,6 +99,22 @@
         "prince of destruction"
       ],
       "made_for": "Prince of Destruction 3D"
+    },
+    "weapon-sheets": {
+      "name": "Weapon sheets",
+      "kind": "weapon",
+      "tags": [
+        "weapon",
+        "sheets"
+      ]
+    },
+    "willys-jeep": {
+      "name": "Willys jeep",
+      "kind": "vehicle",
+      "tags": [
+        "vehicle",
+        "car"
+      ]
     }
   }
 }

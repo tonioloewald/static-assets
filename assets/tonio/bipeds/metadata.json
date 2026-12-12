@@ -555,6 +555,16 @@
       ],
       "made_for": "Prince of Destruction 3D"
     },
+    "orc-warlord": {
+      "name": "Orc warlord",
+      "kind": "humanoid monster",
+      "tags": [
+        "monster",
+        "orc",
+        "fantasy"
+      ],
+      "note": "no reference sheet here yet"
+    },
     "peasant-boy": {
       "name": "Peasant boy",
       "kind": "person",

@@ -11,9 +11,12 @@
  * (the one nearest 10k is the preview), the original (-full.glb or -2M.glb: reported,
  * not linked, too big for the CDN), and for a rigged mesh its joints and clips (each
  * glTF animation's extras: speed in m/s, once: 1 for a clip played once). Paths are
- * relative to the CDN root (cdn.tosijs.net/<path>).
+ * relative to the CDN root (cdn.tosijs.net/<path>). Each main reference sheet gets a
+ * 320 px <slug>-reference-thumb.jpg for lists (made with macOS sips when missing or
+ * older than the sheet): the sheets themselves are about 600 kB each.
  */
 import { readdirSync, readFileSync, statSync, existsSync, writeFileSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
 import { join } from 'node:path'
 
 const ROOT = join(import.meta.dir, '..', 'assets')
@@ -73,7 +76,15 @@ for (const [section, title] of Object.entries(SECTIONS)) {
         rigged ??= { joints: g.joints, clips: g.clips, meshes: [] }
         ;(rigged.meshes as unknown[]).push({ path: `${base}/${slug}/rigged/${n}`, bytes: statSync(here('rigged', n)).size, triangles: g.triangles })
       }
-    const references = names.filter((n) => /-reference(-[\w-]+)?\.(jpe?g)$/.test(n)).sort().map((n) => `${base}/${slug}/${n}`)
+    const references = names.filter((n) => /-reference(-[\w-]+)?\.(jpe?g)$/.test(n) && !n.endsWith('-thumb.jpg')).sort().map((n) => `${base}/${slug}/${n}`)
+    const main = names.find((n) => n === `${slug}-reference.jpg` || n === `${slug}-reference.jpeg`) ?? references[0]?.split('/').pop()
+    let thumb: string | null = null
+    if (main) {
+      const t = `${slug}-reference-thumb.jpg`
+      if (!existsSync(here(t)) || statSync(here(t)).mtimeMs < statSync(here(main)).mtimeMs)
+        spawnSync('sips', ['-Z', '320', '-s', 'format', 'jpeg', '-s', 'formatOptions', '70', here(main), '--out', here(t)], { stdio: 'ignore' })
+      if (existsSync(here(t))) thumb = `${base}/${slug}/${t}`
+    }
     const preview = meshes.length ? meshes.reduce((a, b) => (Math.abs(b.triangles - 10000) < Math.abs(a.triangles - 10000) ? b : a)).path : null
     const { license, ...rest } = t as { license?: string }
     entries.push({
@@ -82,14 +93,19 @@ for (const [section, title] of Object.entries(SECTIONS)) {
       ...(license === 'CC0 1.0' ? CC0 : CC_BY),
       reference: references.find((r) => r.endsWith(`${slug}-reference.jpeg`) || r.endsWith(`${slug}-reference.jpg`)) ?? references[0] ?? null,
       references,
-      thumb: names.includes(`${slug}-10k-thumb.png`) ? `${base}/${slug}/${slug}-10k-thumb.png` : null,
+      thumb,
       preview,
       meshes,
       original: original ? { triangles: readGlb(here(original)).triangles, bytes: statSync(here(original)).size } : null,
       rigged,
     })
   }
-  entries.sort((a, b) => ((a as { sheet?: number }).sheet ?? 999) - ((b as { sheet?: number }).sheet ?? 999) || a.slug.localeCompare(b.slug))
+  // the bestiary in its sheets' order (the order they were made), the rest by name
+  entries.sort((a, b) =>
+    section === 'creatures'
+      ? ((a as { sheet?: number }).sheet ?? 999) - ((b as { sheet?: number }).sheet ?? 999) || a.slug.localeCompare(b.slug)
+      : String((a as { name?: string }).name).localeCompare(String((b as { name?: string }).name)),
+  )
   writeFileSync(
     join(dir, 'catalogue.json'),
     JSON.stringify({ title, credit: ns.credit, attribution: `${ns.credit}: CC BY 4.0 unless an entry says otherwise`, cdn: 'https://cdn.tosijs.net/', generated: new Date().toISOString().slice(0, 10), entries }, null, 2) + '\n',
