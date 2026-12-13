@@ -1,7 +1,7 @@
 // Image → textured mesh (Meshy 7.5 + Meshy 7 texture), then remeshes to the given face
 // counts, downloading every GLB. Task ids are written to tasks.json as soon as they exist,
 // so a rerun resumes instead of paying for a second task.
-//   bun meshy-creature.ts <image.png> <slug> <outDir> [faces...]
+//   bun meshy-creature.ts <image.png> <slug> <outDir> [faces... | none]
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -10,7 +10,8 @@ const key = process.env.MESHY_API_KEY
 if (!key) throw new Error('MESHY_API_KEY is not set')
 const [image, slug, outDir, ...facesArg] = process.argv.slice(2)
 if (!image || !slug || !outDir) throw new Error('usage: <image> <slug> <outDir> [faces...]')
-const faces = (facesArg.length ? facesArg : ['10000', '3000']).map(Number)
+// faces: the remeshes' triangle counts (default 10000 3000); 'none' skips remeshing (5 credits each)
+const faces = facesArg[0] === 'none' ? [] : (facesArg.length ? facesArg : ['10000', '3000']).map(Number)
 mkdirSync(outDir, { recursive: true })
 const statePath = join(outDir, 'tasks.json')
 const state: Record<string, string> = existsSync(statePath)
