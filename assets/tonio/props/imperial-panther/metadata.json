@@ -1,6 +1,3 @@
 {
-  "note": "Made for Stir Fried Beetles. Still CC BY 4.0, by Tonio Loewald.",
-  "headers": {
-    "x-made-for": "Stir Fried Beetles"
-  }
+  "note": "Made for Stir Fried Beetles. Still CC BY 4.0, by Tonio Loewald. Licence and made-for are in this subject's entry in ../metadata.json (and so in catalogue.json); a header rule per subject would pass Cloudflare's 100-rule limit for _headers."
 }

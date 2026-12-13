@@ -1,5 +1,6 @@
 {
-  "note": "Tonio's props: vehicles, weapons and scenery, one folder per subject (reference sheets, meshes by triangle count). CC BY 4.0 from the tonio namespace, except folders whose own metadata.json says otherwise (CC0 for the set first released in tonio/ai; Prince of Destruction 3D's carry an x-made-for header). 'entries' is the catalogue's hand-kept half (bun bin/library.ts writes catalogue.json).",
+  "note": "Tonio's props: vehicles, weapons and scenery, one folder per subject (reference sheets, meshes by triangle count). CC BY 4.0 from the tonio namespace, except the set first released in tonio/ai, which stays CC0: each subject's licence and what it was made for (Prince of Destruction 3D, Stir Fried Beetles) are in its entry below, so in catalogue.json, and the license header on every file here says so (one rule for the section: a rule per subject would pass Cloudflare's 100-rule limit for _headers). 'entries' is the catalogue's hand-kept half (bun bin/library.ts writes catalogue.json).",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): free to use, share and adapt, with credit to Tonio Loewald; except the subjects catalogue.json marks CC0 1.0 (public domain, no conditions)",
   "publish": [
     "*/*k.glb",
     "*/*-reference*.jpeg",
