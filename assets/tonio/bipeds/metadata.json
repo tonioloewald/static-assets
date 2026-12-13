@@ -1115,6 +1115,15 @@
         "undead",
         "modern"
       ]
+    },
+    "vishnu": {
+      "name": "Vishnu, the Preserver",
+      "kind": "deity",
+      "tags": [
+        "deity",
+        "hindu",
+        "four-armed"
+      ]
     }
   }
 }

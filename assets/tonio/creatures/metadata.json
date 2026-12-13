@@ -555,6 +555,60 @@
         "dragon",
         "flying"
       ]
+    },
+    "mermaid": {
+      "name": "Mermaid",
+      "plan": "fish with a person",
+      "tags": [
+        "fantasy",
+        "aquatic",
+        "fish",
+        "person",
+        "mermaid"
+      ]
+    },
+    "triton": {
+      "name": "Triton, a merman",
+      "plan": "fish with a person",
+      "tags": [
+        "fantasy",
+        "aquatic",
+        "fish",
+        "person",
+        "merman"
+      ]
+    },
+    "manticore": {
+      "name": "Manticore",
+      "plan": "four-legged with wings",
+      "tags": [
+        "fantasy",
+        "lion",
+        "bat",
+        "scorpion",
+        "chimera",
+        "flyer"
+      ]
+    },
+    "hydra": {
+      "name": "Hydra",
+      "plan": "four-legged, many-headed",
+      "tags": [
+        "fantasy",
+        "reptile",
+        "dragon",
+        "monster"
+      ]
+    },
+    "jellyfish": {
+      "name": "Bioluminescent jellyfish",
+      "plan": "radial floater",
+      "tags": [
+        "sea",
+        "aquatic",
+        "jellyfish",
+        "invertebrate"
+      ]
     }
   }
 }
