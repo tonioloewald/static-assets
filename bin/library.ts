@@ -14,9 +14,15 @@
  * relative to the CDN root (cdn.tosijs.net/<path>). Each main reference sheet gets a
  * 320 px <slug>-reference-thumb.jpg for lists (made with macOS sips when missing or
  * older than the sheet): the sheets themselves are about 600 kB each.
+ *
+ * Each mesh carries `v`, the first 10 hex digits of its sha256. The CDN tells browsers
+ * to keep every file for a year (Cache-Control immutable), and a rig is replaced at the
+ * same name when it improves, so a reader fetches a mesh as <path>?v=<v>: a new mesh is
+ * a new address. The catalogue itself is read with fetch's cache: 'no-cache'.
  */
 import { readdirSync, readFileSync, statSync, existsSync, writeFileSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import { join } from 'node:path'
 
 const ROOT = join(import.meta.dir, '..', 'assets')
@@ -26,6 +32,9 @@ const CC0 = { license: 'CC0 1.0', licenseUrl: 'https://creativecommons.org/publi
 
 type Clip = { name: string; seconds: number; speed?: number; once?: boolean }
 type Glb = { triangles: number; joints: number; clips: Clip[] }
+
+/** A file's version for its URL: the first 10 hex digits of its sha256. */
+const version = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex').slice(0, 10)
 
 function readGlb(path: string): Glb {
   const buf = readFileSync(path)
@@ -65,7 +74,7 @@ for (const [section, title] of Object.entries(SECTIONS)) {
       .map((n) => {
         const g = readGlb(here(n))
         // a mesh can carry its own rig (PoD's are skinned in place): say so, with its clips
-        return { path: `${base}/${slug}/${n}`, bytes: statSync(here(n)).size, triangles: g.triangles, ...(g.joints ? { joints: g.joints, clips: g.clips } : {}) }
+        return { path: `${base}/${slug}/${n}`, v: version(here(n)), bytes: statSync(here(n)).size, triangles: g.triangles, ...(g.joints ? { joints: g.joints, clips: g.clips } : {}) }
       })
       .sort((a, b) => a.triangles - b.triangles)
     const original = names.find((n) => n === `${slug}-full.glb` || /-2M\.glb$/.test(n))
@@ -74,7 +83,7 @@ for (const [section, title] of Object.entries(SECTIONS)) {
       for (const n of readdirSync(here('rigged')).filter((n) => /rigged.*\.glb$/.test(n) && !/full/.test(n)).sort()) {
         const g = readGlb(here('rigged', n))
         rigged ??= { joints: g.joints, clips: g.clips, meshes: [] }
-        ;(rigged.meshes as unknown[]).push({ path: `${base}/${slug}/rigged/${n}`, bytes: statSync(here('rigged', n)).size, triangles: g.triangles })
+        ;(rigged.meshes as unknown[]).push({ path: `${base}/${slug}/rigged/${n}`, v: version(here('rigged', n)), bytes: statSync(here('rigged', n)).size, triangles: g.triangles })
       }
     const references = names.filter((n) => /-reference(-[\w-]+)?\.(jpe?g)$/.test(n) && !n.endsWith('-thumb.jpg')).sort().map((n) => `${base}/${slug}/${n}`)
     const main = names.find((n) => n === `${slug}-reference.jpg` || n === `${slug}-reference.jpeg`) ?? references[0]?.split('/').pop()
