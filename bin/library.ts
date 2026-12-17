@@ -103,6 +103,9 @@ for (const [section, title] of Object.entries(SECTIONS)) {
       reference: references.find((r) => r.endsWith(`${slug}-reference.jpeg`) || r.endsWith(`${slug}-reference.jpg`)) ?? references[0] ?? null,
       references,
       thumb,
+      // each sheet's and the thumbnail's version: the CDN serves them immutable for a year, so a
+      // sheet replaced at the same name was shown from the browser's cache (the cat's v2 sheet)
+      versions: Object.fromEntries([...references, ...(thumb ? [thumb] : [])].map((p) => [p, version(join(ROOT, p))])),
       preview,
       meshes,
       original: original ? { triangles: readGlb(here(original)).triangles, bytes: statSync(here(original)).size } : null,
