@@ -63,6 +63,64 @@ const ALLOWED: RegExp[] = [
 export const allowedOrigin = (origin: string | null): boolean =>
   origin != null && ALLOWED.some((re) => re.test(origin))
 
+/*
+RANGE REQUESTS (board #3532). Pages serves a static file whole: a ranged GET
+(`Range: bytes=0-1`) gets 200 and every byte, with no Accept-Ranges. Browsers
+seek media with ranges, so a <video> scrubbed by script was unseekable (Chrome
+reports `seekable` as [0, 0] and drops every currentTime write; tosijs-product's
+scroll-scrubbed demo sat on its first frame), and iOS Safari would not show the
+video at all. So a single byte range is answered here from the whole response,
+as 206 with Content-Range. Files are at most 25 MiB (the Pages limit), so
+holding one in memory to slice it is fine.
+
+Not handled, and answered whole as before, which the spec allows: several ranges
+in one request, a stale If-Range, and a body Pages has compressed (slicing that
+would cut the encoded bytes, not the file's).
+*/
+export const byteRange = (
+  header: string,
+  size: number
+): { start: number; end: number } | 'unsatisfiable' | null => {
+  const m = /^bytes=(\d*)-(\d*)$/.exec(header.trim())
+  if (!m || (m[1] === '' && m[2] === '')) return null
+  if (m[1] === '') {
+    // `bytes=-n`: the last n bytes; more than the file means all of it
+    const n = Number(m[2])
+    if (n === 0) return 'unsatisfiable'
+    return { start: Math.max(0, size - n), end: size - 1 }
+  }
+  const start = Number(m[1])
+  if (start >= size) return 'unsatisfiable'
+  const end = m[2] === '' ? size - 1 : Math.min(Number(m[2]), size - 1)
+  return end < start ? null : { start, end }
+}
+
+export const ranged = async (request: Request, res: Response): Promise<Response> => {
+  const { method } = request
+  if ((method !== 'GET' && method !== 'HEAD') || res.status !== 200) return res
+  if (res.headers.get('Content-Encoding')) return res
+  const out = new Response(res.body, res)
+  out.headers.set('Accept-Ranges', 'bytes')
+  const header = request.headers.get('Range')
+  if (!header || method === 'HEAD') return out
+  const ifRange = request.headers.get('If-Range')
+  if (ifRange && ifRange !== res.headers.get('ETag')) return out
+  const body = await out.arrayBuffer()
+  const range = byteRange(header, body.byteLength)
+  const headers = new Headers(out.headers)
+  if (range === null) {
+    return new Response(body, { status: 200, headers })
+  }
+  if (range === 'unsatisfiable') {
+    headers.set('Content-Range', `bytes */${body.byteLength}`)
+    headers.delete('Content-Length')
+    return new Response(null, { status: 416, headers })
+  }
+  headers.set('Content-Range', `bytes ${range.start}-${range.end}/${body.byteLength}`)
+  headers.set('Content-Length', String(range.end - range.start + 1))
+  return new Response(body.slice(range.start, range.end + 1), { status: 206, headers })
+}
+
 interface Context {
   request: Request
   next: () => Promise<Response>
@@ -87,7 +145,7 @@ export const onRequest = async ({ request, next }: Context): Promise<Response> =
     return new Response(null, { status: ok ? 204 : 403, headers })
   }
 
-  const res = await next()
+  const res = await ranged(request, await next())
   const out = new Response(res.body, res)
   out.headers.delete('Access-Control-Allow-Origin')
   if (ok) out.headers.set('Access-Control-Allow-Origin', allow!)
